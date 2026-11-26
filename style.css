@@ -1,0 +1,25 @@
+/* 允许直接在相机框内拖动头像，同时防止手机端下拉误触页面滚动 */
+.mesAvatarWrapper .avatar:has(img.movable-avatar-active) {
+  cursor: grab !important;
+  touch-action: none !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+.mesAvatarWrapper .avatar.is-dragging {
+  cursor: grabbing !important;
+}
+
+/* 防止浏览器原生拖拽图片产生半透明重影 */
+.mesAvatarWrapper .avatar img.movable-avatar-active {
+  -webkit-user-drag: none !important;
+  user-select: none !important;
+  transition: transform 0.06s linear;
+}
+
+/* 超高清原图渲染优化 */
+.mesAvatarWrapper .avatar img.hd-avatar-crisp {
+  image-rendering: -webkit-optimize-contrast;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
