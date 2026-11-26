@@ -1,0 +1,11 @@
+{
+  "display_name": "HD Movable Avatar (超高清可移动头像)",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Custom",
+  "version": "1.0.0",
+  "homePage": "https://github.com/your-username/ST-HD-Movable-Avatar"
+}
